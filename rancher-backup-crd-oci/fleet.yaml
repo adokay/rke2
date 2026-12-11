@@ -1,0 +1,9 @@
+defaultNamespace: cattle-resources-system
+
+labels:
+  app: rancher-backup-crd-oci
+
+helm:
+  repo: oci://registry.suse.com/rancher/catalog/rancher-backup-crd
+  version: "110.0.4+up11.0.5"
+  releaseName: rancher-backup-crd
