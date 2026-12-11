@@ -1,0 +1,13 @@
+apiVersion: fleet.cattle.io/v1alpha1
+kind: GitRepo
+metadata:
+  name: suse-repo-piplines
+  namespace: fleet-local
+spec:
+  branch: main
+  insecureSkipTLSVerify: true
+  repo: https://github.com/adokay/rke2.git
+  paths:
+    - suse-test1/pipelines
+  targets:
+    - clusterName: local
