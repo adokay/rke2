@@ -23,5 +23,5 @@ targetCustomizations:
   kustomize:
     dir: overlays/double
   correctDrift:
-    enabled: false
-    force: false
+    enabled: true
+    force: true
