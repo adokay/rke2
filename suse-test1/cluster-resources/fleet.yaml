@@ -22,3 +22,6 @@ targetCustomizations:
       management.cattle.io/cluster-display-name:  double
   kustomize:
     dir: overlays/double
+  correctDrift:
+    enabled: true
+    force: true
