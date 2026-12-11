@@ -1,0 +1,7 @@
+defaultNamespace: cattle-resources-system
+
+helm:
+  repo: https://charts.rancher.io
+  chart: rancher-backup
+  version: "110.0.4+up11.0.5"
+  releaseName: rancher-backup
