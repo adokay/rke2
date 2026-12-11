@@ -9,7 +9,7 @@ spec:
   insecureSkipTLSVerify: true
   keepResources: true
   paths:
-    - suse-test1/cluster-resources/
+    - suse-test3/cluster-resources/
   repo: https://github.com/adokay/rke2.git
   targets:
     - clusterName: custom
