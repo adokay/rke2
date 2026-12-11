@@ -3,7 +3,7 @@ defaultNamespace: cattle-resources-system
 dependsOn:
   - selector:
       matchLabels:
-        app: rancher-backup-crd-oci
+        app: ocibackupcrd-rancher-backup-crd-oci
 
 helm:
   repo: oci://registry.suse.com/rancher/catalog/rancher-backup
