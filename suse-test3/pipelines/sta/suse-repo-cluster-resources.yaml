@@ -1,0 +1,16 @@
+---
+apiVersion: fleet.cattle.io/v1alpha1
+kind: GitRepo
+metadata:
+  name: suse-repo1-piplines
+  namespace: fleet-default
+spec:
+  branch: main
+  insecureSkipTLSVerify: true
+  keepResources: true
+  paths:
+    - suse-test1/cluster-resources/
+  repo: https://github.com/adokay/rke2.git
+  targets:
+    - clusterName: custom
+    - clusterName: double

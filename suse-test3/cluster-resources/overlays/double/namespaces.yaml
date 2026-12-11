@@ -1,0 +1,16 @@
+---
+apiVersion: v1
+kind: Namespace
+metadata:
+  labels:
+    pod-security.kubernetes.io/audit: restricted
+    pod-security.kubernetes.io/enforce: baseline
+  name: suse-repo1
+---
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  namespace: suse-repo1
+  name: myapp
+data:
+  key: value

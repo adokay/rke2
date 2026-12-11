@@ -1,0 +1,27 @@
+kustomize:
+  # Use a custom folder for kustomize resources. This folder must contain a
+  # kustomization.yaml file.
+  dir: ./base
+
+# fleet always deploys everything as a helm bundle,
+# e.g. including the kustomization resources we use here. To import exiting resources into this bundle we set the ownserhip flag
+helm:
+  takeOwnership: true
+
+targetCustomizations:
+- name: custom
+  clusterSelector:
+    matchLabels:
+      management.cattle.io/cluster-display-name:  custom
+  kustomize:
+    dir: overlays/custom
+
+- name: double
+  clusterSelector:
+    matchLabels:
+      management.cattle.io/cluster-display-name:  double
+  kustomize:
+    dir: overlays/double
+  correctDrift:
+    enabled: true
+    force: true
